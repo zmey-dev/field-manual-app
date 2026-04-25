@@ -1,6 +1,7 @@
 {
-  "short_name": "React App",
-  "name": "Create React App Sample",
+  "short_name": "Field Manual",
+  "name": "Field Manual - Healing Trauma Companion",
+  "description": "A companion app for A Field Manual to Healing Trauma",
   "icons": [
     {
       "src": "favicon.ico",
@@ -20,6 +21,8 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "theme_color": "#4a7354",
+  "background_color": "#faf8f5",
+  "orientation": "portrait-primary",
+  "categories": ["health", "lifestyle", "medical"]
 }
